@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-frontend/
+.env
+.env.*
+!.env.example
+secure_db.json
+secure_db.json.*
+master.key
+*.log

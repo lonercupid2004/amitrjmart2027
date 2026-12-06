@@ -1,0 +1,6 @@
+{
+  "name": "Amitrjmart",
+  "description": "Amitrjmart - A fresh grocery supermarket integrated with real-time Tally XML synchronization, end-to-end data encryption, and advanced administrative dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
