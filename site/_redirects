@@ -1,2 +1,2 @@
-/api/* /api-unavailable.json 404!
+/api/* https://api2027.amitrjmart.com/api/:splat 200!
 /* /index.html 200
